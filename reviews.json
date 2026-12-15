@@ -3,7 +3,7 @@
   "properties": {
     "teck-loft": {
       "name": "Teck Loft",
-      "links": { "Airbnb": "" },
+      "links": { "Airbnb": "https://www.airbnb.de/rooms/1498029061371789076#reviews" },
       "quotes": [
         { "t": "Gut gelegen, sehr sauber und hervorragend ausgestattet. Nett waren auch die Details: Wasser und Schokolade zur Begrüßung.", "by": "Tamara", "when": "Juli 2026", "src": "Airbnb" },
         { "t": "Kleines feines Studio mit Nähe zu Bahnhof und Innenstadt. … Alles sehr sauber und ansprechend eingerichtet.", "by": "Lara", "when": "April 2026", "src": "Airbnb" },
