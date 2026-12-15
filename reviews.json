@@ -1,0 +1,37 @@
+{
+  "updated": "2026-12-15",
+  "properties": {
+    "teck-loft": {
+      "name": "Teck Loft",
+      "links": { "Airbnb": "" },
+      "quotes": [
+        { "t": "Gut gelegen, sehr sauber und hervorragend ausgestattet. Nett waren auch die Details: Wasser und Schokolade zur Begrüßung.", "by": "Tamara", "when": "Juli 2026", "src": "Airbnb" },
+        { "t": "Kleines feines Studio mit Nähe zu Bahnhof und Innenstadt. … Alles sehr sauber und ansprechend eingerichtet.", "by": "Lara", "when": "April 2026", "src": "Airbnb" },
+        { "t": "Die Unterkunft ist genau wie auf den Fotos beschrieben und man hat alles was man braucht.", "by": "Hannah", "when": "Februar 2026", "src": "Airbnb" },
+        { "t": "Alles war perfekt!", "by": "Rania", "when": "März 2026", "src": "Airbnb" }
+      ]
+    },
+    "teck-retreat": {
+      "name": "Teck Retreat",
+      "links": { "Airbnb": "https://www.airbnb.de/rooms/1698110668258864679#reviews" },
+      "quotes": [
+        { "t": "Die Wohnung war sehr geräumig, sauber und ordentlich. Sie hatte alles was man bräuchte, die Küche war gut ausgestattet.", "by": "Vladislav", "when": "Oktober 2026", "src": "Airbnb" },
+        { "t": "Die Wohnung ist super ausgestattet. Wir können einen Aufenthalt vor Ort nur empfehlen.", "by": "Annika", "when": "Oktober 2026", "src": "Airbnb" },
+        { "t": "Eine wunderschöne Wohnung, sauber und ordentlich … Die Lage ist hervorragend, ein ruhiges Viertel.", "by": "Fawad", "when": "Juni 2026", "src": "Airbnb", "note": "aus dem Italienischen" },
+        { "t": "Alles wie beschrieben. Parkmöglichkeiten in der Nähe. Sehr sauber.", "by": "Thore", "when": "Oktober 2026", "src": "Airbnb" },
+        { "t": "Waren rundum sehr zufrieden, immer wieder gern.", "by": "Abdullah", "when": "November 2026", "src": "Airbnb" }
+      ]
+    },
+    "retiro-pinar": {
+      "name": "Retiro Pinar",
+      "stars": false,
+      "links": { "Booking.com": "https://www.booking.com/hotel/es/retiro-pinar-family-home-with-patio.de.html#tab-reviews" },
+      "quotes": [
+        { "t": "Das Haus ist geräumig, komfortabel und sehr gut ausgestattet. Es liegt ideal, nahe am Strand und direkt gegenüber einem hübschen Park mit Eichhörnchen.", "by": "Sabira", "when": "August 2026", "src": "Booking.com", "score": "10/10", "note": "aus dem Französischen" },
+        { "t": "Die Gastgeber waren sehr aufmerksam und höflich. Im Haus gibt es alles, was man brauchen könnte. Gegenüber liegt ein wunderbarer Pinienpark.", "by": "Kateryna", "when": "August 2026", "src": "Booking.com", "score": "9/10", "note": "aus dem Ukrainischen" },
+        { "t": "Wir empfehlen dieses Haus ohne Zögern und würden gern wiederkommen!", "by": "Sabira", "when": "August 2026", "src": "Booking.com", "score": "10/10", "note": "aus dem Französischen" },
+        { "t": "Alles super! Besonders die Veranda!", "by": "Yuliia", "when": "November 2026", "src": "Booking.com", "score": "9/10", "note": "Auszug, aus dem Ukrainischen" }
+      ]
+    }
+  }
+}
