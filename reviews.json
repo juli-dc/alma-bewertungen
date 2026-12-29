@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-29",
   "properties": {
     "teck-loft": {
       "name": "Teck Loft",
@@ -15,11 +15,11 @@
       "name": "Teck Retreat",
       "links": { "Airbnb": "https://www.airbnb.de/rooms/1698110668258864679#reviews" },
       "quotes": [
+        { "t": "Wir haben unsere Zeit hier sehr genossen! Sehr gut eingerichtete Wohnung.", "by": "Jordan", "when": "Dezember 2026", "src": "Airbnb", "note": "aus dem Englischen" },
+        { "t": "Waren rundum sehr zufrieden, immer wieder gern.", "by": "Abdullah", "when": "November 2026", "src": "Airbnb" },
         { "t": "Die Wohnung war sehr geräumig, sauber und ordentlich. Sie hatte alles was man bräuchte, die Küche war gut ausgestattet.", "by": "Vladislav", "when": "Oktober 2026", "src": "Airbnb" },
         { "t": "Die Wohnung ist super ausgestattet. Wir können einen Aufenthalt vor Ort nur empfehlen.", "by": "Annika", "when": "Oktober 2026", "src": "Airbnb" },
-        { "t": "Eine wunderschöne Wohnung, sauber und ordentlich … Die Lage ist hervorragend, ein ruhiges Viertel.", "by": "Fawad", "when": "Juni 2026", "src": "Airbnb", "note": "aus dem Italienischen" },
-        { "t": "Alles wie beschrieben. Parkmöglichkeiten in der Nähe. Sehr sauber.", "by": "Thore", "when": "Oktober 2026", "src": "Airbnb" },
-        { "t": "Waren rundum sehr zufrieden, immer wieder gern.", "by": "Abdullah", "when": "November 2026", "src": "Airbnb" }
+        { "t": "Alles wie beschrieben. Parkmöglichkeiten in der Nähe. Sehr sauber.", "by": "Thore", "when": "Oktober 2026", "src": "Airbnb" }
       ]
     },
     "retiro-pinar": {
